@@ -1,0 +1,26 @@
+THÔNG BÁO ĐỒNG Ý GIÁM SÁT (CONSENT NOTICE)
+==========================================
+
+Phần mềm PCBot Agent là công cụ quản trị nội bộ. Khi cài đặt, máy tính
+này có thể được Quản trị viên (IT/Admin) thực hiện các thao tác sau qua
+Telegram để phục vụ công việc và bảo vệ tài sản công ty:
+
+  • Xem thông tin phần cứng, tải CPU/RAM/ổ đĩa, kết nối mạng.
+  • Xem danh sách tiến trình, đóng ứng dụng đang chạy.
+  • Tắt máy, khởi động lại, khoá màn hình.
+  • Chụp ảnh màn hình, quay video màn hình.
+  • Bật webcam, micro (có chỉ báo) để xác minh trong trường hợp sự cố.
+  • Truyền tệp tin lên/xuống thư mục công việc.
+  • Gửi thông báo (toast/popup) tới người dùng.
+  • Đổi hình nền, phát âm thanh, đọc văn bản qua loa.
+
+CAM KẾT:
+  ▸ Không thu thập mật khẩu, cookie trình duyệt, dữ liệu cá nhân ngoài
+    phạm vi công việc.
+  ▸ Mọi lệnh đều được ghi vào nhật ký audit
+    (C:\ProgramData\PCBot\audit.log) để có thể tra cứu.
+  ▸ Một biểu tượng ở khay hệ thống cho thấy agent đang chạy.
+  ▸ Bạn có quyền yêu cầu IT gỡ cài đặt bất kỳ lúc nào.
+
+Bằng việc nhấn "I Agree" / "Tôi đồng ý" và tiếp tục cài đặt, bạn xác nhận
+đã đọc thông báo này và đồng ý với chính sách giám sát của công ty.

@@ -1,0 +1,27 @@
+THỎA THUẬN SỬ DỤNG NỘI BỘ — PCBot Agent
+========================================
+
+1. PHẠM VI
+   Phần mềm này chỉ được phép cài đặt trên các máy tính thuộc sở hữu hoặc
+   được Doanh nghiệp quản lý hợp pháp, và được người sử dụng máy tính
+   đồng ý trước khi cài đặt.
+
+2. QUYỀN HẠN
+   Quản trị viên (sở hữu Bot Token + Chat ID admin) có thể thực hiện các
+   thao tác giám sát/điều khiển được liệt kê trong CONSENT.txt.
+
+3. TRÁCH NHIỆM
+   Người triển khai (IT/Admin) chịu trách nhiệm pháp lý về việc sử dụng
+   phần mềm đúng mục đích, không vi phạm Luật An toàn thông tin mạng,
+   Bộ luật Lao động và các quy định liên quan tại nơi triển khai.
+
+4. KHÔNG BẢO HÀNH
+   Phần mềm cung cấp "AS-IS". Tổ chức phát hành nội bộ không chịu trách
+   nhiệm cho thiệt hại phát sinh từ việc cấu hình sai hoặc bot token bị
+   lộ.
+
+5. CHẤM DỨT
+   Người dùng có thể yêu cầu IT gỡ cài đặt bất cứ lúc nào; quá trình gỡ
+   sẽ tạo file pcbot_uninstall_report.txt trên Desktop.
+
+Bằng việc tiếp tục, bạn xác nhận đã đọc và đồng ý.

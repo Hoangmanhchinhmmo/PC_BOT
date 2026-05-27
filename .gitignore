@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtualenv
+.venv/
+venv/
+env/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Inno Setup output
+installer/Output/
+
+# Vendor binaries (xem assets/README.md)
+assets/*.exe
+
+# Installer icon (chưa có — copy thủ công)
+# installer/icon.ico       # bỏ comment nếu icon thật chứa logo nội bộ
+
+# Logs / runtime
+*.log
+logs/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets (nếu lỡ tạo trong repo)
+.env
+.env.*
+config.ini
